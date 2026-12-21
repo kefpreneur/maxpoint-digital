@@ -10,11 +10,11 @@ const NAV_LINKS = [
 ];
 
 const SERVICE_LINKS = [
-  { href: '#contact?service=seo', label: 'SEO' },
-  { href: '#contact?service=social-media', label: 'Social Media Management' },
-  { href: '#contact?service=content-marketing', label: 'Content Marketing' },
-  { href: '#contact?service=web-development', label: 'Website Development' },
-  { href: '#contact?service=paid-advertising', label: 'Paid Advertising' },
+  { href: '#contact-seo', label: 'SEO' },
+  { href: '#contact-social-media', label: 'Social Media Management' },
+  { href: '#contact-content-marketing', label: 'Content Marketing' },
+  { href: '#contact-web-development', label: 'Website Development' },
+  { href: '#contact-paid-advertising', label: 'Paid Advertising' },
 ];
 
 const SOCIALS = [

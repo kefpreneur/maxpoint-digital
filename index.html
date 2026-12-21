@@ -9,23 +9,65 @@
       name="description"
       content="MaxPoint Digital helps small businesses, startups, and established brands grow online through SEO, social media management, content marketing, website development, and paid advertising. Book a free consultation."
     />
-    <meta name="keywords" content="digital marketing agency, SEO, social media management, content marketing, website development, paid advertising" />
+    <meta name="robots" content="index, follow" />
+
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="MaxPoint Digital | Digital Marketing Agency" />
+    <meta property="og:site_name" content="MaxPoint Digital" />
+    <meta property="og:title" content="MaxPoint Digital | Digital Marketing Agency for Growing Businesses" />
     <meta
       property="og:description"
-      content="SEO, social media, content, web development, and paid advertising for growing businesses. Book a consultation with MaxPoint Digital."
+      content="SEO, social media management, content marketing, website development, and paid advertising for growing businesses. Book a free consultation."
     />
-    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="MaxPoint Digital | Digital Marketing Agency for Growing Businesses" />
+    <meta
+      name="twitter:description"
+      content="SEO, social media management, content marketing, website development, and paid advertising for growing businesses. Book a free consultation."
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "MaxPoint Digital",
+        "description": "Digital marketing agency helping small businesses, startups, and established brands improve their online presence through SEO, social media management, content marketing, website development, and paid advertising.",
+        "knowsAbout": [
+          "Search Engine Optimization",
+          "Social Media Management",
+          "Content Marketing",
+          "Website Development",
+          "Paid Advertising"
+        ],
+        "makesOffer": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Search Engine Optimization" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Social Media Management" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Content Marketing" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Website Development" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Paid Advertising" } }
+        ]
+      }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
-    <meta property="og:image" content="https://bolt.new/static/og_default.png">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+    <script>
+      // Canonical and og:url depend on the final deployment domain, so they are
+      // resolved from the deployed origin instead of being hard-coded.
+      (function () {
+        var url = window.location.origin + '/';
+        var canonical = document.createElement('link');
+        canonical.rel = 'canonical';
+        canonical.href = url;
+        document.head.appendChild(canonical);
+        var ogUrl = document.createElement('meta');
+        ogUrl.setAttribute('property', 'og:url');
+        ogUrl.content = url;
+        document.head.appendChild(ogUrl);
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>

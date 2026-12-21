@@ -48,8 +48,9 @@ export function Services() {
                   ))}
                 </ul>
                 <a
-                  href={`#contact?service=${service.id}`}
+                  href={`#contact-${service.id}`}
                   className="mt-7 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-600 transition-colors hover:text-brand-500"
+                  aria-label={`Book a consultation for ${service.title}`}
                 >
                   Book a consultation
                   <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />

@@ -6,28 +6,27 @@ const VALID_SERVICES = [
   'content-marketing',
   'web-development',
   'paid-advertising',
-  'not-sure'];
+  'not-sure',
+];
 
 /**
- * Supports CTA links shaped like `#contact?service=seo`. The browser cannot scroll
- * to that hash on its own (the section id is `contact`), so this hook parses the
- * service parameter, scrolls the contact section into view, and reports the
+ * Supports CTA links shaped like `#contact-seo`. The browser cannot scroll to that
+ * hash on its own (the section id is `contact`), so this hook parses the service
+ * from the hash, scrolls the contact section into view, and reports the
  * pre-selected service.
  */
 export function useServiceFromHash(onService: (service: string) => void) {
   useEffect(() => {
     function handleHash() {
       const hash = window.location.hash;
-      if (!hash.startsWith('#contact?')) return;
-      const params = new URLSearchParams(hash.split('?')[1]);
-      const service = params.get('service');
-      if (!service || !VALID_SERVICES.includes(service)) return;
+      if (!hash.startsWith('#contact-')) return;
+      const service = hash.replace('#contact-', '');
+      if (!VALID_SERVICES.includes(service)) return;
 
       document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
       // Let the scroll settle before updating the select, so the change is visible.
-      const timer = window.setTimeout(() => onService(service), 500);
+      window.setTimeout(() => onService(service), 500);
       history.replaceState(null, '', '#contact');
-      return () => window.clearTimeout(timer);
     }
 
     handleHash();

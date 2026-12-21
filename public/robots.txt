@@ -1,0 +1,6 @@
+# robots.txt for MaxPoint Digital
+User-agent: *
+Allow: /
+
+# Sitemap: add a line here once the final production domain is known, e.g.:
+# Sitemap: https://www.your-domain.com/sitemap.xml
